@@ -1,0 +1,5 @@
+# Cross-workspace collaboration: one Host row (tools + settings API) and one
+# browser row (the Settings page). The client manifest lives in package.json.
+- insert:
+    - id: cross-workspace-collab
+      name: dsh-cross-workspace-collab

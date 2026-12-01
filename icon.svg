@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Cross-workspace collaboration">
+  <rect x="4" y="12" width="36" height="26" rx="9" fill="#2f6fed"/>
+  <path d="M14 38 L13 46 L23 38 Z" fill="#2f6fed"/>
+  <rect x="26" y="26" width="34" height="24" rx="9" fill="#e8f0ff" stroke="#2f6fed" stroke-width="3"/>
+  <path d="M48 50 L50 57 L39 50 Z" fill="#e8f0ff" stroke="#2f6fed" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="21" cy="25" r="3.2" fill="#ffffff"/>
+  <circle cx="33" cy="25" r="3.2" fill="#ffffff"/>
+  <circle cx="39" cy="39" r="3" fill="#2f6fed"/>
+  <circle cx="50" cy="39" r="3" fill="#2f6fed"/>
+  <path d="M42 39 H47" stroke="#2f6fed" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

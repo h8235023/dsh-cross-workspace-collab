@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cross-workspace collaboration",
+    "description": "Let an agent read another conversation's transcript and ask it questions — only for conversations the user enables, and only at the lower of the two conversations' levels.",
+    "detail": "docs/DETAIL.md"
+  }
+}

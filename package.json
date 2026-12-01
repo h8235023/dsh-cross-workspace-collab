@@ -1,0 +1,51 @@
+{
+  "name": "dsh-cross-workspace-collab",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Cross-workspace collaboration: read an enabled conversation's transcript and ask it questions, with user-managed grants and minimum-permission inheritance.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cross-session",
+    "collaboration"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/h8235023/dsh-cross-workspace-collab.git"
+  },
+  "homepage": "https://github.com/h8235023/dsh-cross-workspace-collab#readme",
+  "bugs": {
+    "url": "https://github.com/h8235023/dsh-cross-workspace-collab/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "test"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}
